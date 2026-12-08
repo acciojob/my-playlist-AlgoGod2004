@@ -1,1 +1,36 @@
 /*  your css code here. If applicable */
+h1,h2{
+text-align:center ;
+font-weight: 1200;
+}
+body{
+	background-color:rgb(204,204,204)
+}
+.player_one{
+	background-color:rgb(255,255,255);
+	padding:15px;
+    margin: 50px;
+	border-radius:6 px black;
+    width: 90%;
+}
+video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.player_two{
+	background-color:rgb(255,255,255);
+	padding:5px;
+    width: 90%;
+}
+.songs{
+    border: 3px solid black;
+    border-radius: 8px;
+    width: 90%;
+    background-color: white;
+    margin: 50px;
+    
+}
+audio{
+    width: 100%;
+}
