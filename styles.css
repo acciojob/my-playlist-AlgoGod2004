@@ -31,6 +31,10 @@ video{
     margin: 50px;
     
 }
+li{
+	list-style-type:none;
+	text-decoration-line:none;
+}
 audio{
     width: 100%;
 }
